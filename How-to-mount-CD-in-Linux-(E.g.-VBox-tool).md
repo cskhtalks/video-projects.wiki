@@ -1,4 +1,4 @@
-`sudo mkdir /mnt/cdrom`
-`sudo mount /dev/cdrom /mnt/cdrom`
-`cd /mnt/cdrom`
+`sudo mkdir /mnt/cdrom`<br />
+`sudo mount /dev/cdrom /mnt/cdrom`<br />
+`cd /mnt/cdrom`<br />
 `sudo sh ./VBoxLinuxAdditions.run --nox11`
